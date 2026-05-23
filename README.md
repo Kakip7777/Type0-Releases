@@ -8,7 +8,7 @@
 
 直接ダウンロード (latest):
 
-    https://github.com/Kakip7777/Type0-Releases/releases/latest/download/Type0-1.1.0.dmg
+    https://github.com/Kakip7777/Type0-Releases/releases/latest/download/Type0-1.2.0.dmg
 
 ## このリポジトリについて
 
